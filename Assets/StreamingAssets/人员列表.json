@@ -1,0 +1,47 @@
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "tmSafePersonOuts": [
+      
+     
+      
+      {
+        "hatId": "f6eff99e003d4e93b5ea5157cd4eac83",
+        "siteId": 10,
+        "name": "次仁罗布",
+        "longitude": null,
+        "latitude": null,
+        "high": null,
+        "title": "未知职务",
+        "deptName": "生产技术室",
+        "personId": "5190839543946907679",
+        "personCard": "13",
+        "uniqueId": "",
+        "ruleId": "5196772506378453991",
+        "status": 1,
+        "sort": null,
+        "isAble": 1,
+        "createTime": "2023-12-14 18:50:02.0",
+        "createBy": null,
+        "createName": null,
+        "updateTime": null,
+        "remark": null,
+        "pointCode": "030P050",
+        "pointAddress": "4030斜井",
+        "layerName": "2",
+        "isOnline": 1,
+        "info": {
+"cacheGisX":"402.291995741183",
+"cacheGisY":"634.8197684366678",
+"pointWz":"3940m分段"
+
+        }
+      }
+    ],
+    "jobPerson": null,
+    "onlineNum": 4,
+    "totalNum": 132
+  },
+  "ok": true
+}

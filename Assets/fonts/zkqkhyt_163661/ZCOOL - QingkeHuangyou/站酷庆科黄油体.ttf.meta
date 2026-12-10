@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: ac865676912598a49a00ab1024d881da
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - zcoolqingkehuangyouti
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: c39db751bc3e1c2478a81c192e75faa2, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

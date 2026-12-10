@@ -1,0 +1,44 @@
+[
+ {
+  "file": "底框1.png",
+  "role": "待确认_411x180.png",
+  "guid": "493f79f44446b97c3cd758fc7bf40319",
+  "w": 411,
+  "h": 180
+ },
+ {
+  "file": "底框2.png",
+  "role": "待确认_411x180_2.png",
+  "guid": "47b4236a37efe449c6dfadcb4984a11d",
+  "w": 411,
+  "h": 180
+ },
+ {
+  "file": "底框3.png",
+  "role": "待确认_411x250.png",
+  "guid": "f76c3c888cfcadabc2a6a915c6bcbba2",
+  "w": 411,
+  "h": 250
+ },
+ {
+  "file": "底框4.png",
+  "role": "待确认_411x250_2.png",
+  "guid": "5d1c25129ac2cfabbeac217a1286aeae",
+  "w": 411,
+  "h": 250
+ },
+ {
+  "file": "底框5.png",
+  "role": "待确认_408x190.png",
+  "guid": "d18aabfbaab86d4f8d8163a1365409ed",
+  "w": 408,
+  "h": 190
+ },
+ {
+  "file": "底框6.png",
+  "role": "待确认_408x776.png",
+  "guid": "e1998266d3009ce464ea01a4dd42bc0b",
+  "w": 408,
+  "h": 776
+ }
+]

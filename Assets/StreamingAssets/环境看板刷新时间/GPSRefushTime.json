@@ -1,0 +1,14 @@
+{
+    "status": 200,
+    "message": "OK",
+    "data": {
+
+"Fisttimeone":"-65",
+"Fisttimetwo":"-5",
+"Sencondtimeone":"-1",
+"Sencondtimetwo":"5"
+
+
+    },
+    "ok": true
+}

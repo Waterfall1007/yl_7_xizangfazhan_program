@@ -1,0 +1,275 @@
+{
+    "status": 200,
+    "message": "OK",
+    "data": {
+        "4030m": [
+            {
+                "label": null,
+                "name": "风机硐室风速",
+                "value1": "0.00m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "风机硐室风压",
+                "value1": "0.00Pa",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "风机硐室开停",
+                "value1": "0.10",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "三叉口": [
+            {
+                "label": null,
+                "name": "3910阶段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3910阶段O2",
+                "value1": "19.20%vol",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3910阶段风速",
+                "value1": "0.00m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "进风井处": [
+            {
+                "label": null,
+                "name": "3960分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3960分段O2",
+                "value1": "20.10%vol",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3960分段风速",
+                "value1": "0.00m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "3890阶段": [
+            {
+                "label": null,
+                "name": "3890平硐CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3890平硐O2",
+                "value1": "-",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "避灾硐室": [
+            {
+                "label": null,
+                "name": "3900分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3900分段O2",
+                "value1": "-",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "维修间硐室": [
+            {
+                "label": null,
+                "name": "3890平硐CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3890平硐O2",
+                "value1": "-",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "4030m斜井口": [
+            {
+                "label": null,
+                "name": "风机硐室风速",
+                "value1": "0.00m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "回风井处": [
+            {
+                "label": null,
+                "name": "3960分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3960分段风速",
+                "value1": "0.00m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "3890平硐口": [
+            {
+                "label": null,
+                "name": "3890平硐风速",
+                "value1": "5.70m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3890平硐CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3890平硐O2",
+                "value1": "-",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "回风井": [
+            {
+                "label": null,
+                "name": "3920分段风速",
+                "value1": "3.30m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3920分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "铲车维修硐室": [
+            {
+                "label": null,
+                "name": "3900分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3900分段O2",
+                "value1": "-",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "2#穿脉": [
+            {
+                "label": null,
+                "name": "3920分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3920分段O2",
+                "value1": "20.00%vol",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "3#穿脉": [
+            {
+                "label": null,
+                "name": "3920分段CO",
+                "value1": "0.00ppm",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            },
+            {
+                "label": null,
+                "name": "3920分段O2",
+                "value1": "20.00%vol",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ],
+        "斜坡道口": [
+            {
+                "label": null,
+                "name": "3920分段风速",
+                "value1": "0.00m/s",
+                "value2": null,
+                "value3": null,
+                "value4": null
+            }
+        ]
+    },
+    "ok": true
+}

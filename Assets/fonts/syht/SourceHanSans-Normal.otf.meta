@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 5b3f97256144d3e40b29ded5044e9c3b
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Source Han Sans
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 789d62f57ec6044448ad35bef84a9111, type: 3}
+  - {fileID: 12800000, guid: 44ad28712a1d2c74fa07682c3a336f75, type: 3}
+  - {fileID: 12800000, guid: 19b08b248fc89c843b8d5d66d6edb1bc, type: 3}
+  - {fileID: 12800000, guid: b7bed285d0faf1345849c3d70e58d8c6, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

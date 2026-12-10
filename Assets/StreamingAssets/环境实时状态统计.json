@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "onLine": 39,
+    "offLine": 0,
+    "total": 39,
+    "map": {
+      "氧气": 11,
+      "一氧化碳": 13,
+      "风速": 1,
+      "风压": 1
+    }
+  },
+  "ok": true
+}

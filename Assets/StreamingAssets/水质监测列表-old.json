@@ -1,0 +1,549 @@
+{
+    "status": 200,
+    "message": "OK",
+    "data": [
+        {
+            "pollutantStationId": "init00001",
+            "siteId": 10,
+            "stationId": "XZKY123456789000",
+            "stationName": "XZKY123456789000",
+            "lang": "111",
+            "lat": "22",
+            "height": "2",
+            "isAble": 1,
+            "createTime": "2025-07-29 16:04:32.0",
+            "remark": null,
+            "onLineStatus": 0,
+            "alarmStatus": null,
+            "realTimeData": {
+                "siteId": 10,
+                "qn": "20250729133433103",
+                "equipmentCode": "XZKY123456789000",
+                "receiveDateTime": "2025-07-29 13:34:30",
+                "timeStamp": 1753767270000,
+                "dataList": [
+                    {
+                        "factorCode": "w21003",
+                        "factorName": "氨氮",
+                        "originalFactorCode": "60",
+                        "unitConcentration": "毫克/升",
+                        "unitEmissions": "千克",
+                        "dataType": "N4.2",
+                        "monitorValue": "0.1750",
+                        "monitorFlag": "N",
+                        "warningStatus": 0
+                    },
+                    {
+                        "factorCode": "w01018",
+                        "factorName": "化学需氧量",
+                        "originalFactorCode": "11",
+                        "unitConcentration": "毫克/升",
+                        "unitEmissions": "千克",
+                        "dataType": "N5.1",
+                        "monitorValue": "6.9000",
+                        "monitorFlag": "N",
+                        "warningStatus": 0
+                    },
+                    {
+                        "factorCode": "w01010",
+                        "factorName": "水温",
+                        "originalFactorCode": "--",
+                        "unitConcentration": "摄氏度",
+                        "unitEmissions": null,
+                        "dataType": "N3.1",
+                        "monitorValue": "16.3000",
+                        "monitorFlag": "N",
+                        "warningStatus": 0
+                    },
+                    {
+                        "factorCode": "w01001",
+                        "factorName": "pH值",
+                        "originalFactorCode": "1",
+                        "unitConcentration": "无量纲",
+                        "unitEmissions": null,
+                        "dataType": "N2.2",
+                        "monitorValue": "8.8700",
+                        "monitorFlag": "N",
+                        "warningStatus": 0
+                    },
+                    {
+                        "factorCode": "w00001",
+                        "factorName": null,
+                        "originalFactorCode": null,
+                        "unitConcentration": null,
+                        "unitEmissions": null,
+                        "dataType": null,
+                        "monitorValue": "304262.0000",
+                        "monitorFlag": "N",
+                        "warningStatus": 0
+                    },
+                    {
+                        "factorCode": "w00000",
+                        "factorName": "污水",
+                        "originalFactorCode": "B01",
+                        "unitConcentration": "升/秒",
+                        "unitEmissions": "立方米",
+                        "dataType": "N5.2",
+                        "monitorValue": "95.6389",
+                        "monitorFlag": "N",
+                        "warningStatus": 0
+                    }
+                ]
+            },
+            "realTimeStatus": null,
+            "historyList": [
+                {
+                    "siteId": 10,
+                    "qn": "20250729133433103",
+                    "equipmentCode": "XZKY123456789000",
+                    "receiveDateTime": "2025-07-29 13:34:30",
+                    "timeStamp": 1753767270000,
+                    "dataList": [
+                        {
+                            "factorCode": "w21003",
+                            "factorName": "氨氮",
+                            "originalFactorCode": "60",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N4.2",
+                            "monitorValue": "0.1750",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01018",
+                            "factorName": "化学需氧量",
+                            "originalFactorCode": "11",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N5.1",
+                            "monitorValue": "6.9000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01010",
+                            "factorName": "水温",
+                            "originalFactorCode": "--",
+                            "unitConcentration": "摄氏度",
+                            "unitEmissions": null,
+                            "dataType": "N3.1",
+                            "monitorValue": "16.3000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01001",
+                            "factorName": "pH值",
+                            "originalFactorCode": "1",
+                            "unitConcentration": "无量纲",
+                            "unitEmissions": null,
+                            "dataType": "N2.2",
+                            "monitorValue": "8.8700",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00001",
+                            "factorName": null,
+                            "originalFactorCode": null,
+                            "unitConcentration": null,
+                            "unitEmissions": null,
+                            "dataType": null,
+                            "monitorValue": "304262.0000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00000",
+                            "factorName": "污水",
+                            "originalFactorCode": "B01",
+                            "unitConcentration": "升/秒",
+                            "unitEmissions": "立方米",
+                            "dataType": "N5.2",
+                            "monitorValue": "95.6389",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        }
+                    ]
+                },
+                {
+                    "siteId": 10,
+                    "qn": "20250729133433103",
+                    "equipmentCode": "XZKY123456789000",
+                    "receiveDateTime": "2025-07-29 13:34:30",
+                    "timeStamp": 1753767270000,
+                    "dataList": [
+                        {
+                            "factorCode": "w21003",
+                            "factorName": "氨氮",
+                            "originalFactorCode": "60",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N4.2",
+                            "monitorValue": "0.1750",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01018",
+                            "factorName": "化学需氧量",
+                            "originalFactorCode": "11",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N5.1",
+                            "monitorValue": "6.9000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01010",
+                            "factorName": "水温",
+                            "originalFactorCode": "--",
+                            "unitConcentration": "摄氏度",
+                            "unitEmissions": null,
+                            "dataType": "N3.1",
+                            "monitorValue": "16.3000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01001",
+                            "factorName": "pH值",
+                            "originalFactorCode": "1",
+                            "unitConcentration": "无量纲",
+                            "unitEmissions": null,
+                            "dataType": "N2.2",
+                            "monitorValue": "8.8700",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00001",
+                            "factorName": null,
+                            "originalFactorCode": null,
+                            "unitConcentration": null,
+                            "unitEmissions": null,
+                            "dataType": null,
+                            "monitorValue": "304262.0000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00000",
+                            "factorName": "污水",
+                            "originalFactorCode": "B01",
+                            "unitConcentration": "升/秒",
+                            "unitEmissions": "立方米",
+                            "dataType": "N5.2",
+                            "monitorValue": "95.6389",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        }
+                    ]
+                },
+                {
+                    "siteId": 10,
+                    "qn": "20250729133433103",
+                    "equipmentCode": "XZKY123456789000",
+                    "receiveDateTime": "2025-07-29 13:34:30",
+                    "timeStamp": 1753767270000,
+                    "dataList": [
+                        {
+                            "factorCode": "w21003",
+                            "factorName": "氨氮",
+                            "originalFactorCode": "60",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N4.2",
+                            "monitorValue": "0.1750",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01018",
+                            "factorName": "化学需氧量",
+                            "originalFactorCode": "11",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N5.1",
+                            "monitorValue": "6.9000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01010",
+                            "factorName": "水温",
+                            "originalFactorCode": "--",
+                            "unitConcentration": "摄氏度",
+                            "unitEmissions": null,
+                            "dataType": "N3.1",
+                            "monitorValue": "16.3000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01001",
+                            "factorName": "pH值",
+                            "originalFactorCode": "1",
+                            "unitConcentration": "无量纲",
+                            "unitEmissions": null,
+                            "dataType": "N2.2",
+                            "monitorValue": "8.8700",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00001",
+                            "factorName": null,
+                            "originalFactorCode": null,
+                            "unitConcentration": null,
+                            "unitEmissions": null,
+                            "dataType": null,
+                            "monitorValue": "304262.0000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00000",
+                            "factorName": "污水",
+                            "originalFactorCode": "B01",
+                            "unitConcentration": "升/秒",
+                            "unitEmissions": "立方米",
+                            "dataType": "N5.2",
+                            "monitorValue": "95.6389",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        }
+                    ]
+                },
+                {
+                    "siteId": 10,
+                    "qn": "20250729133433103",
+                    "equipmentCode": "XZKY123456789000",
+                    "receiveDateTime": "2025-07-29 13:34:30",
+                    "timeStamp": 1753767270000,
+                    "dataList": [
+                        {
+                            "factorCode": "w21003",
+                            "factorName": "氨氮",
+                            "originalFactorCode": "60",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N4.2",
+                            "monitorValue": "0.1750",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01018",
+                            "factorName": "化学需氧量",
+                            "originalFactorCode": "11",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N5.1",
+                            "monitorValue": "6.9000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01010",
+                            "factorName": "水温",
+                            "originalFactorCode": "--",
+                            "unitConcentration": "摄氏度",
+                            "unitEmissions": null,
+                            "dataType": "N3.1",
+                            "monitorValue": "16.3000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01001",
+                            "factorName": "pH值",
+                            "originalFactorCode": "1",
+                            "unitConcentration": "无量纲",
+                            "unitEmissions": null,
+                            "dataType": "N2.2",
+                            "monitorValue": "8.8700",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00001",
+                            "factorName": null,
+                            "originalFactorCode": null,
+                            "unitConcentration": null,
+                            "unitEmissions": null,
+                            "dataType": null,
+                            "monitorValue": "304262.0000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00000",
+                            "factorName": "污水",
+                            "originalFactorCode": "B01",
+                            "unitConcentration": "升/秒",
+                            "unitEmissions": "立方米",
+                            "dataType": "N5.2",
+                            "monitorValue": "95.6389",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        }
+                    ]
+                },
+                {
+                    "siteId": 10,
+                    "qn": "20250729133433103",
+                    "equipmentCode": "XZKY123456789000",
+                    "receiveDateTime": "2025-07-29 13:34:30",
+                    "timeStamp": 1753767270000,
+                    "dataList": [
+                        {
+                            "factorCode": "w21003",
+                            "factorName": "氨氮",
+                            "originalFactorCode": "60",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N4.2",
+                            "monitorValue": "0.1750",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01018",
+                            "factorName": "化学需氧量",
+                            "originalFactorCode": "11",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N5.1",
+                            "monitorValue": "6.9000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01010",
+                            "factorName": "水温",
+                            "originalFactorCode": "--",
+                            "unitConcentration": "摄氏度",
+                            "unitEmissions": null,
+                            "dataType": "N3.1",
+                            "monitorValue": "16.3000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01001",
+                            "factorName": "pH值",
+                            "originalFactorCode": "1",
+                            "unitConcentration": "无量纲",
+                            "unitEmissions": null,
+                            "dataType": "N2.2",
+                            "monitorValue": "8.8700",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00001",
+                            "factorName": null,
+                            "originalFactorCode": null,
+                            "unitConcentration": null,
+                            "unitEmissions": null,
+                            "dataType": null,
+                            "monitorValue": "304262.0000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00000",
+                            "factorName": "污水",
+                            "originalFactorCode": "B01",
+                            "unitConcentration": "升/秒",
+                            "unitEmissions": "立方米",
+                            "dataType": "N5.2",
+                            "monitorValue": "95.6389",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        }
+                    ]
+                },
+                {
+                    "siteId": 10,
+                    "qn": "20250729133433103",
+                    "equipmentCode": "XZKY123456789000",
+                    "receiveDateTime": "2025-07-29 13:34:30",
+                    "timeStamp": 1753767270000,
+                    "dataList": [
+                        {
+                            "factorCode": "w21003",
+                            "factorName": "氨氮",
+                            "originalFactorCode": "60",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N4.2",
+                            "monitorValue": "0.1750",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01018",
+                            "factorName": "化学需氧量",
+                            "originalFactorCode": "11",
+                            "unitConcentration": "毫克/升",
+                            "unitEmissions": "千克",
+                            "dataType": "N5.1",
+                            "monitorValue": "6.9000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01010",
+                            "factorName": "水温",
+                            "originalFactorCode": "--",
+                            "unitConcentration": "摄氏度",
+                            "unitEmissions": null,
+                            "dataType": "N3.1",
+                            "monitorValue": "16.3000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w01001",
+                            "factorName": "pH值",
+                            "originalFactorCode": "1",
+                            "unitConcentration": "无量纲",
+                            "unitEmissions": null,
+                            "dataType": "N2.2",
+                            "monitorValue": "8.8700",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00001",
+                            "factorName": null,
+                            "originalFactorCode": null,
+                            "unitConcentration": null,
+                            "unitEmissions": null,
+                            "dataType": null,
+                            "monitorValue": "304262.0000",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        },
+                        {
+                            "factorCode": "w00000",
+                            "factorName": "污水",
+                            "originalFactorCode": "B01",
+                            "unitConcentration": "升/秒",
+                            "unitEmissions": "立方米",
+                            "dataType": "N5.2",
+                            "monitorValue": "95.6389",
+                            "monitorFlag": "N",
+                            "warningStatus": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "ok": true
+}

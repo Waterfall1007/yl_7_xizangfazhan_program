@@ -1,0 +1,127 @@
+{
+  "status": 200,
+  "message": "OK",
+  "data": [
+    {
+      "production": "990.0",
+      "vehicle": "铁马#13"
+    },
+    {
+      "production": "18.0",
+      "vehicle": "铁马#33"
+    },
+    {
+      "production": "504.0",
+      "vehicle": "铁马#35"
+    },
+    {
+      "production": "558.0",
+      "vehicle": "铁马#36"
+    },
+    {
+      "production": "450.0",
+      "vehicle": "铁马#38"
+    },
+    {
+      "production": "504.0",
+      "vehicle": "铁马#39"
+    },
+    {
+      "production": "576.0",
+      "vehicle": "铁马#47"
+    },
+    {
+      "production": "1260.0",
+      "vehicle": "TR50#31"
+    },
+    {
+      "production": "1215.0",
+      "vehicle": "贝拉斯#14"
+    },
+    {
+      "production": "765.0",
+      "vehicle": "贝拉斯#15"
+    },
+    {
+      "production": "1080.0",
+      "vehicle": "贝拉斯#17"
+    },
+    {
+      "production": "675.0",
+      "vehicle": "贝拉斯#20"
+    },
+    {
+      "production": "1575.0",
+      "vehicle": "贝拉斯#21"
+    },
+    {
+      "production": "360.0",
+      "vehicle": "贝拉斯#24"
+    },
+    {
+      "production": "180.0",
+      "vehicle": "贝拉斯#25"
+    },
+    {
+      "production": "1620.0",
+      "vehicle": "贝拉斯#27"
+    },
+    {
+      "production": "1802.0",
+      "vehicle": "TR60#06"
+    },
+    {
+      "production": "1908.0",
+      "vehicle": "TR60#07"
+    },
+    {
+      "production": "1802.0",
+      "vehicle": "TR60#08"
+    },
+    {
+      "production": "1908.0",
+      "vehicle": "TR60#09"
+    },
+    {
+      "production": "1855.0",
+      "vehicle": "TR60#12"
+    },
+    {
+      "production": "2014.0",
+      "vehicle": "TR60#13"
+    },
+    {
+      "production": "1272.0",
+      "vehicle": "TR60#14"
+    },
+    {
+      "production": "2014.0",
+      "vehicle": "TR60#15"
+    },
+    {
+      "production": "1643.0",
+      "vehicle": "TR60#16"
+    },
+    {
+      "production": "2332.0",
+      "vehicle": "卡特#01"
+    },
+    {
+      "production": "2491.0",
+      "vehicle": "卡特#02"
+    },
+    {
+      "production": "2173.0",
+      "vehicle": "卡特#03"
+    },
+    {
+      "production": "1643.0",
+      "vehicle": "卡特#04"
+    },
+    {
+      "production": "1908.0",
+      "vehicle": "卡特#05"
+    }
+  ],
+  "ok": true
+}

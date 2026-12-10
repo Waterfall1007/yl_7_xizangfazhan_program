@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - TwoCam
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Terrain
+  - TWOModer
+  - HongPei
+  - "3890\u5E73\u6D1E"
+  - "3900m\u5206\u6BB5"
+  - "3910m\u5206\u6BB5"
+  - "3920m\u5206\u6BB5"
+  - "3930m\u5206\u6BB5"
+  - "3940m\u5206\u6BB5"
+  - "3950m\u5206\u6BB5"
+  - "4030\u659C\u4E95"
+  - "3960m\u5206\u6BB5"
+  - "3970m\u5206\u6BB5"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

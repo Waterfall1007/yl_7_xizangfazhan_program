@@ -1,0 +1,305 @@
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "分段3900维修车间": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "洞口3890": [
+      {
+        "label": null,
+        "name": "风速",
+        "value1": "7.00m/s",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "分段3900回风井": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "阶段3890回风井": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "平硐3890维修车间": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "阶段3930南部回风井": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "地压": [
+      {
+        "label": null,
+        "name": "平硐38904地压",
+        "value1": "0.00KPa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "分段390002地压",
+        "value1": "0.00KPa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "阶段39302地压",
+        "value1": "0.00KPa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "阶段3950地压",
+        "value1": "0.41KPa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "阶段3950地压1",
+        "value1": "0.00KPa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "斜井4030": [
+      {
+        "label": null,
+        "name": "风速",
+        "value1": "0.00m/s",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "风速",
+        "value1": "0.00m/s",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "风压",
+        "value1": "0.00pa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "回风机4050": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "风速",
+        "value1": "0.00m/s",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "风压",
+        "value1": "0.00KPa",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "阶段3950": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "阶段3930南部矿体转运溜井": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "水质监测": [
+      {
+        "label": null,
+        "name": "PH",
+        "value1": "0.00null",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "总铬",
+        "value1": "0.00Mg/L",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "化学需氧量 ",
+        "value1": "0.00Mg/L",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "六价铬",
+        "value1": "0.00Mg/L",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "瞬时流量",
+        "value1": "0.00m3/H",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "平硐3890配电室": [
+      {
+        "label": null,
+        "name": "CO",
+        "value1": "0.00ppm",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "O2",
+        "value1": "-",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ]
+  },
+  "ok": true
+}

@@ -1,0 +1,45 @@
+{
+    "image":  "C:\\Users\\63554\\Desktop\\unity project\\yl_7_xizangfazhan_program\\tools\\uivision\\out\\_probe\\r3.png",
+    "width":  564,
+    "height":  1317,
+    "engine":  "zh-Hans-CN",
+    "lines":  [
+                  {
+                      "text":  "矿 体 列 表",
+                      "x":  27,
+                      "y":  46,
+                      "w":  157,
+                      "h":  41,
+                      "words":  [
+                                    {
+                                        "text":  "矿",
+                                        "x":  27,
+                                        "y":  49,
+                                        "w":  39,
+                                        "h":  38
+                                    },
+                                    {
+                                        "text":  "体",
+                                        "x":  67,
+                                        "y":  48,
+                                        "w":  38,
+                                        "h":  39
+                                    },
+                                    {
+                                        "text":  "列",
+                                        "x":  108,
+                                        "y":  47,
+                                        "w":  36,
+                                        "h":  38
+                                    },
+                                    {
+                                        "text":  "表",
+                                        "x":  148,
+                                        "y":  46,
+                                        "w":  36,
+                                        "h":  37
+                                    }
+                                ]
+                  }
+              ]
+}

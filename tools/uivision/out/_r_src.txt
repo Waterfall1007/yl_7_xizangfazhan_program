@@ -1,0 +1,43 @@
+﻿bg (1)  tr=8431188144251029066 go=8431188144251029065 active=1 rect=(1931.7,0.0,1164.6,1204.0) a=(1,0)->(1,1) piv=(0.5,0.5) pos=(916,0) sd=(1164.61,1104)
+   Image 8431188144251029067 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\西藏发展-首页_slices\右侧.png color=('1', '1', '1', '1') type=0 raycast=0
+   Mono 4689049857934327414 guid:31a19414c41e5ae4aae2af33fee712f6
+  Image (2)  tr=9194899812627539353 go=6457457591102529795 active=1 rect=(2697.0,58.1,383.1,1131.5) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(374.48,-21.81) sd=(383.05,1131.51)
+     Image 7334152911635304634 sprite=None color=('1', '1', '1', '0') type=0 raycast=1
+     Mono 8264819050822737479 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\Tools\UIEnter_Exit.cs
+  视频墙  tr=5678276400075716034 go=5678276400075716033 active=1 rect=(3080.0,313.7,100.0,100.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(616,238.3) sd=(100,100)
+     Mono 1647951123606255171 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\UIPanel\anquanjichengpingtai\shipin_qiang.cs
+        refushtime: 300
+    框体底  tr=2914112534598476185 go=1229650944450366586 active=1 rect=(2647.2,148.2,408.0,1011.3) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-278.8,-290.15) sd=(408,1011.3)
+       Image 8090027933574845987 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\安全看板-视频墙.png color=('1', '1', '1', '1') type=0 raycast=0
+       Mono 407960593035513476 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\Tools\UIEnter_Exit.cs
+    Image (1)  tr=5678276401774098853 go=5678276401774098852 active=1 rect=(2647.2,107.2,412.0,41.0) a=(0,1)->(0,1) piv=(0,1) pos=(-432.8,206.5) sd=(412,41)
+       Image 5678276401774098854 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\barHeader.png color=('1', '1', '1', '1') type=0 raycast=1
+      图标  tr=9221322798278281895 go=9221322798278281894 active=1 rect=(2640.2,109.7,49.0,43.0) a=(0,1)->(0,1) piv=(0,1) pos=(-7,-2.5) sd=(49,43)
+         Image 9221322798278281897 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\视频墙.png color=('1', '1', '1', '1') type=0 raycast=1
+    GameObject (1)  tr=5678276400610507460 go=5678276400610507459 active=1 rect=(3080.0,313.7,100.0,100.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(0,0) sd=(100,100)
+      Text (Legacy)  tr=5678276401313114079 go=5678276401313114078 active=1 rect=(2684.8,112.7,200.0,30.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-345.17,236) sd=(200,30)
+         Text 5678276401313114064 '视频墙' fs=16 align=3 color=('1', '1', '1', '1')
+    data  tr=5678276401726923664 go=5678276401726923679 active=0 rect=(3080.0,313.7,100.0,100.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(0,0) sd=(100,100)
+      部门1  tr=5678276401348214237 go=5678276401348214236 active=1 rect=(2941.5,219.5,56.9,30.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-160.1,129.2) sd=(56.85,30)
+         Text 5678276401348214238 '1263' fs=25 align=5 color=('1', '1', '1', '1')
+      部门2  tr=5678276401608895546 go=5678276401608895545 active=1 rect=(2941.5,258.6,56.9,30.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-160.1,90.1) sd=(56.85,30)
+         Text 5678276401608895547 '986' fs=25 align=5 color=('1', '1', '1', '1')
+      部门3  tr=5678276399937490093 go=5678276399937490092 active=1 rect=(2938.3,296.8,56.9,30.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-163.3,51.9) sd=(56.85,30)
+         Text 5678276399937490094 '125' fs=25 align=5 color=('1', '1', '1', '1')
+      访客  tr=5678276399982188895 go=5678276399982188894 active=1 rect=(2938.3,330.3,56.9,30.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-163.3,18.4) sd=(56.85,30)
+         Text 5678276399982188880 '125' fs=25 align=5 color=('1', '1', '1', '1')
+    videos  tr=6882171492037106022 go=6882171492037106021 active=1 rect=(2662.7,653.9,377.0,0.0) a=(0.5,0.5)->(0.5,0.5) piv=(0.5,0.5) pos=(-278.8,-290.15) sd=(377,0)
+       Mono 6882171492037106024 guid:3245ec927659c4140ac4f8d17403cc18
+       Mono 6882171492037106023 guid:59f8146938fff824cb5fd77236b75775
+      videoitem  tr=6882171493152234917 go=6882171493152234916 active=1 rect=(2474.2,547.4,377.0,213.0) a=(0,0)->(0,0) piv=(0.5,0.5) pos=(0,0) sd=(377,213)
+         Image 6882171493152234918 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\视频列表边框.png color=('1', '1', '1', '1') type=0 raycast=1
+         Mono 2541514305865850387 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\UIPanel\anquanjichengpingtai\shipin_qiangitem.cs
+      videoitem (1)  tr=6882171492392947071 go=6882171492392947070 active=1 rect=(2474.2,547.4,377.0,213.0) a=(0,0)->(0,0) piv=(0.5,0.5) pos=(0,0) sd=(377,213)
+         Image 6882171492392947008 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\视频列表边框.png color=('1', '1', '1', '1') type=0 raycast=1
+         Mono 5989350893323134313 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\UIPanel\anquanjichengpingtai\shipin_qiangitem.cs
+      videoitem (2)  tr=6882171493047346659 go=6882171493047346658 active=1 rect=(2474.2,547.4,377.0,213.0) a=(0,0)->(0,0) piv=(0.5,0.5) pos=(0,0) sd=(377,213)
+         Image 6882171493047346660 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\视频列表边框.png color=('1', '1', '1', '1') type=0 raycast=1
+         Mono 491950405762027782 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\UIPanel\anquanjichengpingtai\shipin_qiangitem.cs
+      videoitem (3)  tr=6882171491396836088 go=6882171491396836087 active=1 rect=(2474.2,547.4,377.0,213.0) a=(0,0)->(0,0) piv=(0.5,0.5) pos=(0,0) sd=(377,213)
+         Image 6882171491396836089 sprite=C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\UI\安全集成平台_slices\视频列表边框.png color=('1', '1', '1', '1') type=0 raycast=1
+         Mono 4514789882203189546 C:\Users\63554\Desktop\unity project\yl_7_xizangfazhan_program\Assets\Scripts\UIPanel\anquanjichengpingtai\shipin_qiangitem.cs

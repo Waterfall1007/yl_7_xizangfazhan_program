@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: fe47bb662c1f10f48b50781dd659c9a9
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Alibaba PuHuiTi
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: e8c1bc89de5a6f0448247525c0449368, type: 3}
+  - {fileID: 12800000, guid: 29b0f668db68c8e43835d104ef8c81cf, type: 3}
+  - {fileID: 12800000, guid: e568083e96d8bd8418d3b563131dd3bf, type: 3}
+  - {fileID: 12800000, guid: 16efdcf32c8cbf7458f3aeefc0c0303f, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

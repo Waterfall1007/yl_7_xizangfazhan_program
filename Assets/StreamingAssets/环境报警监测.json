@@ -1,0 +1,27 @@
+{
+    "status": 200,
+    "message": "OK",
+    "data": [
+      {
+        "id": "6e52ecb43408413faa060d6007c66a49",
+        "siteId": 10,
+        "stationId": "1001",
+        "stationName": "洞口3890",
+        "middlePiece": "3890",
+        "deviceId": "2001",
+        "deviceName": "洞口3890风速4",
+        "alarmDay": "2023-10-24",
+        "alarmType": "风速",
+        "alarmBegin": "2023-10-24 12:46:00",
+        "alarmEnd": "2023-10-24 11:22:45",
+        "alarmDuration": "2796.75",
+        "alarmInfo": "风速高于预警上限20.00m/s;",
+        "isHandle": "S",
+        "handleTime": "2023-10-24 11:22:45",
+        "handleWay": "自动",
+        "isAble": 1,
+        "createTime": "2023-10-22 12:46:00"
+      }
+    ],
+    "ok": true
+  }

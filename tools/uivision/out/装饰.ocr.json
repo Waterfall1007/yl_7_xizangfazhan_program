@@ -1,0 +1,45 @@
+{
+    "image":  "C:\\Users\\63554\\Desktop\\unity project\\yl_7_xizangfazhan_program\\Assets\\UI\\西藏发展-首页_slices\\顶层上方装饰.png",
+    "width":  714,
+    "height":  45,
+    "engine":  "zh-Hans-CN",
+    "lines":  [
+                  {
+                      "text":  "MINE COMPREHENSIVE CONTROL PLATFORM",
+                      "x":  95,
+                      "y":  21,
+                      "w":  564,
+                      "h":  21,
+                      "words":  [
+                                    {
+                                        "text":  "MINE",
+                                        "x":  95,
+                                        "y":  21,
+                                        "w":  60,
+                                        "h":  20
+                                    },
+                                    {
+                                        "text":  "COMPREHENSIVE",
+                                        "x":  169,
+                                        "y":  21,
+                                        "w":  212,
+                                        "h":  21
+                                    },
+                                    {
+                                        "text":  "CONTROL",
+                                        "x":  394,
+                                        "y":  21,
+                                        "w":  120,
+                                        "h":  21
+                                    },
+                                    {
+                                        "text":  "PLATFORM",
+                                        "x":  528,
+                                        "y":  21,
+                                        "w":  131,
+                                        "h":  21
+                                    }
+                                ]
+                  }
+              ]
+}

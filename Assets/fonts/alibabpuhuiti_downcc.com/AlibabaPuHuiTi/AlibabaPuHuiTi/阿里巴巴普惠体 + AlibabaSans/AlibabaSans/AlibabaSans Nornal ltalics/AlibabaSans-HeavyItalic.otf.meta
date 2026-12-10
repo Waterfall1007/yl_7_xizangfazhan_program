@@ -1,0 +1,30 @@
+fileFormatVersion: 2
+guid: ba51edfb814542545aba3580dad6acef
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Alibaba Sans
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 31af64cceaf0c21498d2cc7c5ead49ff, type: 3}
+  - {fileID: 12800000, guid: 46f46631cce7aa94a874595eb6a97df5, type: 3}
+  - {fileID: 12800000, guid: d2e9fae9f510e3f47b6c32981c583fb4, type: 3}
+  - {fileID: 12800000, guid: 89931ee44e710864dadd294724d0e06d, type: 3}
+  - {fileID: 12800000, guid: 6a48470acd0771c488b8a05a22bce85e, type: 3}
+  - {fileID: 12800000, guid: 371322f077d1f7a4e972ab0d43055289, type: 3}
+  - {fileID: 12800000, guid: 64f8ccd7956f3144b87b055afe21d80e, type: 3}
+  - {fileID: 12800000, guid: b2c01d5a0a0bb1045941d119c40f0128, type: 3}
+  - {fileID: 12800000, guid: c9b75ad4ce754344d9b27d760746466d, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

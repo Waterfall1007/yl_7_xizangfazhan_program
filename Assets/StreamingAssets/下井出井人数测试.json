@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "label": null,
+    "name": null,
+    "value1": "13",
+    "value2": "13",
+    "value3": "131",
+    "value4": null
+  },
+  "ok": true
+}

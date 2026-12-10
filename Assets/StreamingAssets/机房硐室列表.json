@@ -1,0 +1,547 @@
+{
+  "status": 200,
+  "message": "OK",
+  "data": [
+    {
+      "siteId": 10,
+      "isAble": 1,
+      "monitorList": [
+        {
+          "stationId": "108",
+          "stationName": "一号空压机",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "100120",
+              "stationId": "108",
+              "deviceName": "一号空压机电压",
+              "showName": "电压",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "V",
+              "monitorData": "0.27",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10019",
+              "stationId": "108",
+              "deviceName": "一号空压机电流",
+              "showName": "电流",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "1.27",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10021",
+              "stationId": "108",
+              "deviceName": "一号空压机温度",
+              "showName": "温度",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "℃",
+              "monitorData": "22.77",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10022",
+              "stationId": "108",
+              "deviceName": "一号空压机压力",
+              "showName": "压力",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "Mpa",
+              "monitorData": "0.62",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1001"
+        },
+        {
+          "stationId": "109",
+          "stationName": "二号空压机",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10026",
+              "stationId": "109",
+              "deviceName": "二号空压机电流",
+              "showName": "电流",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "1.34",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10027",
+              "stationId": "109",
+              "deviceName": "二号空压机电压",
+              "showName": "电压",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "V",
+              "monitorData": "0.68",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10028",
+              "stationId": "109",
+              "deviceName": "二号空压机温度",
+              "showName": "温度",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "℃",
+              "monitorData": "21.74",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10029",
+              "stationId": "109",
+              "deviceName": "二号空压机压力",
+              "showName": "压力",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "Mpa",
+              "monitorData": "0.63",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1001"
+        },
+        {
+          "stationId": "110",
+          "stationName": "三号空压机",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10030",
+              "stationId": "110",
+              "deviceName": "三号空压机电流",
+              "showName": "电流",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "197.81",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10031",
+              "stationId": "110",
+              "deviceName": "三号空压机电压",
+              "showName": "电压",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "V",
+              "monitorData": "398.48",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10032",
+              "stationId": "110",
+              "deviceName": "三号空压机温度",
+              "showName": "温度",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "℃",
+              "monitorData": "25.37",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10033",
+              "stationId": "110",
+              "deviceName": "三号空压机压力",
+              "showName": "压力",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "Mpa",
+              "monitorData": "0.63",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1001"
+        }
+      ],
+      "ftypeName": "空压机室",
+      "ftypeId": "t1001"
+    },
+    {
+      "siteId": 10,
+      "isAble": 1,
+      "monitorList": [
+        {
+          "stationId": "106",
+          "stationName": "一号风机",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10016",
+              "stationId": "106",
+              "deviceName": "一号风机电流",
+              "showName": "电流",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "91.08",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10017",
+              "stationId": "106",
+              "deviceName": "一号风机电压",
+              "showName": "电压",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "V",
+              "monitorData": "406.09",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10018",
+              "stationId": "106",
+              "deviceName": "一号风机温度",
+              "showName": "温度",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "℃",
+              "monitorData": "12.89",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1002"
+        },
+        {
+          "stationId": "107",
+          "stationName": "二号风机",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10023",
+              "stationId": "107",
+              "deviceName": "二号风机电压",
+              "showName": "电压",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "V",
+              "monitorData": "405.60",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10024",
+              "stationId": "107",
+              "deviceName": "二号风机电压",
+              "showName": "电压",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "V",
+              "monitorData": "405.60",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10025",
+              "stationId": "107",
+              "deviceName": "二号风机温度",
+              "showName": "温度",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "℃",
+              "monitorData": "12.89",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1002"
+        }
+      ],
+      "ftypeName": "风机硐室",
+      "ftypeId": "t1002"
+    },
+    {
+      "siteId": 10,
+      "isAble": 1,
+      "monitorList": [
+        {
+          "stationId": "101",
+          "stationName": "变压器102TM",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10004",
+              "stationId": "101",
+              "deviceName": "变压器102TMIA",
+              "showName": "IA",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "8.84",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10005",
+              "stationId": "101",
+              "deviceName": "变压器102TMIB",
+              "showName": "IB",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "9.10",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10006",
+              "stationId": "101",
+              "deviceName": "变压器102TMIC",
+              "showName": "IC",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "8.89",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1003"
+        },
+        {
+          "stationId": "102",
+          "stationName": "变压器120TM",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10007",
+              "stationId": "102",
+              "deviceName": "变压器120TMIA",
+              "showName": "IA",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "14.90",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10008",
+              "stationId": "102",
+              "deviceName": "变压器120TMIB",
+              "showName": "IB",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "15.17",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10009",
+              "stationId": "102",
+              "deviceName": "变压器120TMIC",
+              "showName": "IC",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "14.80",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1003"
+        },
+        {
+          "stationId": "103",
+          "stationName": "变压器122TM",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10010",
+              "stationId": "103",
+              "deviceName": "变压器122TMIA",
+              "showName": "IA",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "4.08",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10011",
+              "stationId": "103",
+              "deviceName": "变压器122TMIB",
+              "showName": "IB",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "3.91",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10012",
+              "stationId": "103",
+              "deviceName": "变压器122TMIC",
+              "showName": "IC",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "4.07",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1003"
+        },
+        {
+          "stationId": "104",
+          "stationName": "变压器141TM",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10013",
+              "stationId": "104",
+              "deviceName": "变压器141TMIA",
+              "showName": "IA",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "8.45",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10014",
+              "stationId": "104",
+              "deviceName": "变压器141TMIB",
+              "showName": "IB",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "8.61",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10015",
+              "stationId": "104",
+              "deviceName": "变压器141TMIC",
+              "showName": "IC",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "8.86",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1003"
+        },
+        {
+          "stationId": "105",
+          "stationName": "II路电源进线",
+          "lon": null,
+          "lat": null,
+          "heigh": null,
+          "status": 1,
+          "isAble": 1,
+          "extList": [
+            {
+              "deviceId": "10001",
+              "stationId": "105",
+              "deviceName": "II路电源进线IA",
+              "showName": "IA",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "32.89",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10002",
+              "stationId": "105",
+              "deviceName": "II路电源进线IB",
+              "showName": "IB",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "33.19",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            },
+            {
+              "deviceId": "10003",
+              "stationId": "105",
+              "deviceName": "II路电源进线IC",
+              "showName": "IC",
+              "alarmMax": null,
+              "alarmMin": null,
+              "unit": "A",
+              "monitorData": "33.30",
+              "monitorTime": "2025-09-10 14:59:59",
+              "isAble": 1
+            }
+          ],
+          "ftypeId": "t1003"
+        }
+      ],
+      "ftypeName": "中央变电站",
+      "ftypeId": "t1003"
+    }
+  ],
+  "ok": true
+}

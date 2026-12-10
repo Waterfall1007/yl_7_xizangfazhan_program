@@ -1,0 +1,23 @@
+{
+    "status": 200,
+    "message": "OK",
+    "data": [
+      {
+        "label": null,
+        "name": "人员定位",
+        "value1": "130",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      },
+      {
+        "label": null,
+        "name": "视频监控",
+        "value1": "117",
+        "value2": null,
+        "value3": null,
+        "value4": null
+      }
+    ],
+    "ok": true
+  }

@@ -1,0 +1,22 @@
+{
+    "status": 200,
+    "message": "OK",
+    "data": {
+      "systemCount": "4",
+      "completeTotal": "0",
+      "alarmTotal": "0",
+      "deviceDataList": [
+        {
+          "systemName": "环境监测",
+          "completeCount": "0",
+          "alarmCount": "0"
+        },
+        {
+          "systemName": "人员定位",
+          "completeCount": "0",
+          "alarmCount": "0"
+        }
+      ]
+    },
+    "ok": true
+  }

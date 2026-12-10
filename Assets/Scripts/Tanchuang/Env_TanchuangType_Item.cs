@@ -12,8 +12,8 @@ public class Env_TanchuangType_Item : MonoBehaviour
     public void GetData(deviceId_map_Class deviceId_map_Class) {
 
         name_.text = deviceId_map_Class.monitorType;
-        data_.text = deviceId_map_Class.monitorData + " " + deviceId_map_Class.monitorUnit;
-        if (deviceId_map_Class.monitorType=="·çËÙ")
+        data_.text = deviceId_map_Class.monitorData + deviceId_map_Class.monitorUnit;
+        if (deviceId_map_Class.monitorType=="ï¿½ï¿½ï¿½ï¿½")
         {
             type_image.sprite = sprites[0];
         }
